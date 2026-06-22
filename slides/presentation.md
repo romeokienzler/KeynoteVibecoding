@@ -132,6 +132,27 @@ From **vibing the app** → to **vibing the agent that builds it**.
 
 <!-- _class: lead -->
 
+> "If you look at what we've implemented so far, please suggest some directions we can improve the application for better optimization results."
+
+---
+
+![bg contain](images/result-1.png)
+![bg contain](images/result-2.png)
+
+---
+
+<!-- _class: lead -->
+
+> "Implement all, one by one, one commit/push per suggestion, run tests and evaluate performance per iteration, create a summary table at the end."
+
+---
+
+![bg contain](images/summary-table.png)
+
+---
+
+<!-- _class: lead -->
+
 # Thanks
 
 Questions? Ideas? Let's vibe.

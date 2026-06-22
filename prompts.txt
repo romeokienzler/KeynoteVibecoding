@@ -52,3 +52,21 @@ after slide 9 insert the new pic in the images folder
 that didn't work can't see the image in slide 9 on the browser
 ---
 after this slide add the new screenshit
+---
+after slide 11 insert a slide with this quote
+
+if you look at what we've implemented so far, please suggest some directions we can improve the application for better optimization results
+---
+add the 2 new images to one slide, side by side after slide 12
+---
+add another quote b4 the last slide:
+
+implement all, one by one, one commit/push per suggestion, run tests and evaluate performance per iteration, create a summary table at the end
+---
+add the new image
+---
+generate pdf
+---
+add an outlook slide what needs to be done for XAI and tell what IBM is doing in that space
+---
+remove the two slides again
