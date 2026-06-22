@@ -1,0 +1,38 @@
+please store all prompts in sequential order into a file called prompts.txt, seperate by a line
+
+please prepare this project for a vibe coded presentation, it should render from a textual descriuption like md or similar, feel free to use an already existing framework for rendering, I just want the intermediate representation for the presentation to remain human readable
+
+please ask questions if needed and also store the answers in prompts.txt
+---
+Q: Which presentation framework would you like to use?
+A: Marp (Markdown)
+---
+Q: What's the topic/content focus of the presentation?
+A: Vibe coding intro
+---
+Q: How should the presentation be served/viewed?
+A: Both dev + export
+---
+for slide 6, add the IBM stack as well
+
+remove slide 9
+
+after slide 8 insert:
+- next level,  from vibe the app to vibe your agent
+- agent can generate code itself
+- can run code and let the llm fix errors, agent keeps track of what needs to be achieved and let the llm fix what auto generated code failed
+- needs clear guardrails baked in (and human reviewed) to make sure generated code is not missbehaving
+- of cause raises questions on security or ethical constraints
+---
+slide 6, just one table
+
+after slide 9 create an overview of what is state of the art, eg. fabrikai, openrouter, ...
+---
+slide 6, just merge, no need to keep ibm separate
+
+slide 10, create one slide per tool
+---
+slide 1: add my title and affiliation
+---
+Q: What title and affiliation should appear on slide 1?
+A: STSM, Research Engineer, AI and Quantum for Optimization, IBM Research Europe, Zurich/Rueschlikon

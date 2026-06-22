@@ -1,0 +1,15 @@
+{
+  "name": "keynote-vibecoding",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Vibe-coded presentation rendered from Markdown via Marp",
+  "scripts": {
+    "dev": "marp --watch --server slides/",
+    "build": "marp slides/presentation.md -o dist/presentation.html --html",
+    "build:pdf": "marp slides/presentation.md -o dist/presentation.pdf --allow-local-files",
+    "build:pptx": "marp slides/presentation.md -o dist/presentation.pptx --allow-local-files"
+  },
+  "devDependencies": {
+    "@marp-team/marp-cli": "^4.1.2"
+  }
+}
