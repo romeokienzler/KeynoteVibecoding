@@ -83,7 +83,7 @@ IBM Research Europe, Zurich / Rüschlikon
 | Layer       | Examples                                                              |
 |-------------|-----------------------------------------------------------------------|
 | Model       | Claude Opus 4.x, Fable 5, Granite 3.x, Granite Code                   |
-| Harness     | Claude Code, Cursor, Aider, watsonx Code Assistant, Project Wisdom    |
+| Harness     | Claude Code, Cursor, Aider, IBM Bob, Project Wisdom                   |
 | Tools       | Bash, Edit, Web, MCP servers, Ansible Lightspeed                      |
 | Governance  | CLAUDE.md, persistent notes, watsonx.governance, AI guardrails        |
 
@@ -122,97 +122,11 @@ From **vibing the app** → to **vibing the agent that builds it**.
 
 ---
 
-## State of the art
-
-A tour of the tools shaping how we vibe-code today.
+![bg contain](images/agent-loop.png)
 
 ---
 
-## Claude Code
-
-**Agentic CLI from Anthropic.**
-
-- Lives in your terminal, edits files, runs tests, reviews diffs
-- Tool use: Bash, Read/Edit/Write, Web, MCP servers
-- Persistent memory via `CLAUDE.md`
-- Strong at multi-step engineering tasks
-
----
-
-## Cursor
-
-**AI-native IDE, forked from VS Code.**
-
-- Deep repository context — indexes the whole codebase
-- Inline edits, chat, agent mode
-- Tab-completion that *understands* your project
-- The default for many full-time vibe coders
-
----
-
-## Aider
-
-**Terminal pair-programmer.**
-
-- Git-aware: every change becomes a commit
-- Works against any model (Claude, GPT, local Llama, …)
-- Minimal, scriptable, open source
-- Great for power users who live in the shell
-
----
-
-## FabrikAI
-
-**Multi-agent app builder.**
-
-- Vibe-to-product workflows
-- Orchestrates planning, coding, and review agents
-- Generates full applications from natural language briefs
-- Aimed at product teams, not just engineers
-
----
-
-## OpenRouter
-
-**One API across all the frontier models.**
-
-- Claude, GPT, Gemini, Llama, Mistral, DeepSeek, …
-- Unified billing, fallbacks, routing by cost or latency
-- Makes harnesses model-agnostic
-- The "Stripe for LLMs"
-
----
-
-## v0 / Bolt / Lovable
-
-**Prompt-to-app web builders.**
-
-- Type a description → working web app in seconds
-- Live preview, deploy in one click
-- Great for prototypes, landing pages, MVPs
-- Lower the floor for non-developers
-
----
-
-## Devin / SWE-agent
-
-**Autonomous SWE agents.**
-
-- Take a ticket, return a PR
-- Plan, code, test, debug — with minimal supervision
-- Benchmarked on real GitHub issues (SWE-bench)
-- The frontier of "hands-off" coding
-
----
-
-## watsonx Code Assistant
-
-**IBM's enterprise-grade vibe coding.**
-
-- Powered by Granite Code models
-- Compliance, audit, governance baked in
-- Specialized: Ansible Lightspeed, Z modernization, Java migration
-- Built for regulated industries
+![bg contain](images/agent-loop-2.png)
 
 ---
 

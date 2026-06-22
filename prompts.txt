@@ -36,3 +36,19 @@ slide 1: add my title and affiliation
 ---
 Q: What title and affiliation should appear on slide 1?
 A: STSM, Research Engineer, AI and Quantum for Optimization, IBM Research Europe, Zurich/Rueschlikon
+---
+export to pptx
+---
+export to pdf
+---
+add some more context claude code vs github copilot vs ibm bob vs ibm code assistant
+---
+remove all watson code assistant content, only IBM Bob is relevant, watson code assistant is just a pluing (skill) to bob
+---
+remove slide 10-20
+---
+after slide 9 insert the new pic in the images folder
+---
+that didn't work can't see the image in slide 9 on the browser
+---
+after this slide add the new screenshit
